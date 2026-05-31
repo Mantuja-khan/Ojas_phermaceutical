@@ -41,20 +41,20 @@ function Index() {
 
         <div className="relative z-10 mx-auto flex h-full max-w-7xl items-center px-6">
           <div className="max-w-2xl text-primary-foreground">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-semibold leading-tight animate-fade-in-up">
+            <h1 className="text-3xl sm:text-4xl md:text-6xl font-semibold leading-tight animate-fade-in-up">
               Ojas Pharmaceuticals delivering trusted healthcare solutions.
             </h1>
-            <p className="mt-6 text-lg md:text-xl text-primary-foreground/85 leading-relaxed animate-fade-in-up delay-100">
+            <p className="mt-6 text-base md:text-xl text-primary-foreground/85 leading-relaxed animate-fade-in-up delay-100">
               We supply industry-grade pharmaceutical raw materials and finished products trusted by hospitals, manufacturers and distributors across India. Quality, purity and consistency in every formulation.
             </p>
             <div className="mt-10 flex flex-wrap gap-4 animate-fade-in-up delay-200">
               <Link to="/products">
-                <button className="rounded-sm bg-primary px-10 py-4 text-lg font-medium text-primary-foreground shadow-lg hover:bg-[color:var(--brand-dark)] hover:-translate-y-0.5 transition-all duration-300">
+                <button className="rounded-sm bg-primary px-8 md:px-10 py-3 md:py-4 text-base md:text-lg font-medium text-primary-foreground shadow-lg hover:bg-[color:var(--brand-dark)] hover:-translate-y-0.5 transition-all duration-300">
                   EXPLORE
                 </button>
               </Link>
               <Link to="/contact">
-                <button className="rounded-sm border border-primary-foreground/80 bg-transparent px-10 py-4 text-lg font-medium text-primary-foreground hover:bg-primary-foreground hover:text-[color:var(--brand-dark)] hover:-translate-y-0.5 transition-all duration-300">
+                <button className="rounded-sm border border-primary-foreground/80 bg-transparent px-8 md:px-10 py-3 md:py-4 text-base md:text-lg font-medium text-primary-foreground hover:bg-primary-foreground hover:text-[color:var(--brand-dark)] hover:-translate-y-0.5 transition-all duration-300">
                   CONTACT US
                 </button>
               </Link>
@@ -67,7 +67,7 @@ function Index() {
       <section className="py-20 md:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <div className="text-center scroll-reveal">
-            <p className="text-lg text-muted-foreground">Discover the depth of</p>
+            <p className="text-base md:text-lg text-muted-foreground">Discover the depth of</p>
             <h2 className="section-heading underline-accent mt-2">our pharmaceutical excellence</h2>
           </div>
 
@@ -79,8 +79,8 @@ function Index() {
                     <f.icon className="h-7 w-7" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold text-[color:var(--brand-dark)]">{f.title}</h3>
-                    <p className="mt-2 text-lg leading-relaxed text-muted-foreground">{f.text}</p>
+                    <h3 className="text-lg md:text-xl font-semibold text-[color:var(--brand-dark)]">{f.title}</h3>
+                    <p className="mt-2 text-base md:text-lg leading-relaxed text-muted-foreground">{f.text}</p>
                   </div>
                 </li>
               ))}
@@ -107,16 +107,16 @@ function Index() {
               />
             </div>
             <div className="scroll-reveal delay-2">
-              <p className="text-lg text-muted-foreground">Get to know us</p>
+              <p className="text-base md:text-lg text-muted-foreground">Get to know us</p>
               <h2 className="section-heading mt-2">Who We Are</h2>
-              <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
+              <p className="mt-6 text-base md:text-lg leading-relaxed text-muted-foreground">
                 <strong className="text-[color:var(--brand-dark)]">OJAS PHARMACEUTICALS</strong> has a trusted and well-established supply chain network for supplying pharmaceutical raw materials, APIs and formulations to the Pharmaceutical, Healthcare, Nutraceutical, Cosmetics, Veterinary and other allied industries.
               </p>
-              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
+              <p className="mt-4 text-base md:text-lg leading-relaxed text-muted-foreground">
                 With a wide distribution network across India, we support and serve our customer base on a pan-India basis through our professional team — backed by 25+ years of expertise and a commitment to quality in every formulation.
               </p>
-              <Link to="/about" className="mt-8 inline-flex items-center gap-2 rounded-sm bg-primary px-8 py-3 text-lg font-medium text-primary-foreground shadow hover:bg-[color:var(--brand-dark)] hover:-translate-y-0.5 transition-all duration-300">
-                View More <ArrowRight className="h-5 w-5" />
+              <Link to="/about" className="mt-8 inline-flex items-center gap-2 rounded-sm bg-primary px-6 md:px-8 py-2 md:py-3 text-base md:text-lg font-medium text-primary-foreground shadow hover:bg-[color:var(--brand-dark)] hover:-translate-y-0.5 transition-all duration-300">
+                View More <ArrowRight className="h-4 md:h-5 w-4 md:w-5" />
               </Link>
             </div>
           </div>
@@ -127,9 +127,9 @@ function Index() {
       <section className="py-20 md:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <div className="text-center scroll-reveal">
-            <p className="text-lg text-muted-foreground">What we offer</p>
+            <p className="text-base md:text-lg text-muted-foreground">What we offer</p>
             <h2 className="section-heading underline-accent mt-2">Our Products</h2>
-            <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground leading-relaxed">
+            <p className="mx-auto mt-6 max-w-2xl text-base md:text-lg text-muted-foreground leading-relaxed">
               A comprehensive range of pharmaceutical and cosmetics raw materials sourced with strict quality standards.
             </p>
           </div>
@@ -138,27 +138,27 @@ function Index() {
             {productPreview.map(({ icon: Icon, label, samples }, i) => (
               <div key={label} className={`rounded-sm border border-border bg-card p-8 shadow-sm hover:shadow-lg transition-all duration-300 scroll-reveal delay-${i + 1}`}>
                 <div className="flex items-center gap-4 mb-6">
-                  <span className="flex h-14 w-14 items-center justify-center rounded-full border border-[color:var(--brand)]/30 text-[color:var(--brand)]">
-                    <Icon className="h-7 w-7" />
+                  <span className="flex h-12 w-12 md:h-14 md:w-14 items-center justify-center rounded-full border border-[color:var(--brand)]/30 text-[color:var(--brand)]">
+                    <Icon className="h-6 w-6 md:h-7 md:w-7" />
                   </span>
-                  <h3 className="text-xl font-semibold text-[color:var(--brand-dark)]">{label}</h3>
+                  <h3 className="text-lg md:text-xl font-semibold text-[color:var(--brand-dark)]">{label}</h3>
                 </div>
                 <ul className="grid grid-cols-2 gap-2">
                   {samples.map((name) => (
-                    <li key={name} className="flex items-center gap-2 text-base text-muted-foreground">
+                    <li key={name} className="flex items-center gap-2 text-sm md:text-base text-muted-foreground">
                       <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[color:var(--brand)]" />
                       {name}
                     </li>
                   ))}
                 </ul>
-                <p className="mt-4 text-sm text-muted-foreground italic">…and many more</p>
+                <p className="mt-4 text-xs md:text-sm text-muted-foreground italic">…and many more</p>
               </div>
             ))}
           </div>
 
           <div className="mt-10 text-center scroll-reveal delay-3">
-            <Link to="/products" className="inline-flex items-center gap-2 rounded-sm bg-primary px-10 py-4 text-lg font-medium text-primary-foreground shadow hover:bg-[color:var(--brand-dark)] hover:-translate-y-0.5 transition-all duration-300">
-              View All Products <ArrowRight className="h-5 w-5" />
+            <Link to="/products" className="inline-flex items-center gap-2 rounded-sm bg-primary px-8 md:px-10 py-3 md:py-4 text-base md:text-lg font-medium text-primary-foreground shadow hover:bg-[color:var(--brand-dark)] hover:-translate-y-0.5 transition-all duration-300">
+              View All Products <ArrowRight className="h-4 md:h-5 w-4 md:w-5" />
             </Link>
           </div>
         </div>
@@ -169,9 +169,9 @@ function Index() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid gap-6 md:gap-8 md:grid-cols-3">
             {([
-              { to: "/about" as const,   title: "About Us",    text: "25+ years of expertise in pharmaceutical supply chain across India.", cta: "Learn More",    img: cardAbout },
+              { to: "/about" as const, title: "About Us", text: "25+ years of expertise in pharmaceutical supply chain across India.", cta: "Learn More", img: cardAbout },
               { to: "/products" as const, title: "Our Products", text: "Comprehensive catalog of APIs, excipients and cosmetics raw materials.", cta: "View Products", img: cardProducts },
-              { to: "/contact" as const,  title: "Contact Us",   text: "Get in touch for orders, partnerships or any product enquiries.", cta: "Reach Out",    img: cardContact },
+              { to: "/contact" as const, title: "Contact Us", text: "Get in touch for orders, partnerships or any product enquiries.", cta: "Reach Out", img: cardContact },
             ] as const).map((c, i) => (
               <Link
                 key={c.title}

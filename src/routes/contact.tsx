@@ -70,7 +70,7 @@ function ContactPage() {
         <div className="absolute inset-0 bg-[color:var(--brand-dark)]" />
         <div className="relative z-10 flex h-full flex-col items-center justify-center px-6 text-center text-primary-foreground">
           <h1 className="text-3xl md:text-4xl font-semibold underline-accent animate-fade-in-up">Get In Touch</h1>
-          <p className="mx-auto mt-6 max-w-2xl text-base text-primary-foreground/85 leading-relaxed animate-fade-in-up delay-100">
+          <p className="mx-auto mt-6 max-w-2xl text-sm md:text-base text-primary-foreground/85 leading-relaxed animate-fade-in-up delay-100">
             Reach out to Ojas Pharmaceuticals for orders, partnerships, or product enquiries.
           </p>
         </div>
@@ -88,11 +88,11 @@ function ContactPage() {
             ].map((c, i) => {
               const Inner = (
                 <>
-                  <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[color:var(--brand)]/30 text-[color:var(--brand)]">
-                    <c.icon className="h-6 w-6" />
+                  <div className="flex h-12 w-12 md:h-14 md:w-14 items-center justify-center rounded-full border border-[color:var(--brand)]/30 text-[color:var(--brand)]">
+                    <c.icon className="h-5 w-5 md:h-6 md:w-6" />
                   </div>
-                  <h3 className="mt-5 text-base font-semibold text-[color:var(--brand-dark)]">{c.title}</h3>
-                  <p className="mt-2 text-base text-muted-foreground break-words">{c.text}</p>
+                  <h3 className="mt-5 text-sm md:text-base font-semibold text-[color:var(--brand-dark)]">{c.title}</h3>
+                  <p className="mt-2 text-sm md:text-base text-muted-foreground break-words">{c.text}</p>
                 </>
               );
               const classes = `flex flex-col items-center rounded-sm border border-border bg-card p-8 text-center shadow-sm transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-fade-in-up`;
@@ -112,7 +112,7 @@ function ContactPage() {
         <div className="mx-auto max-w-3xl px-6">
           <div className="text-center animate-fade-in-up">
             <h2 className="section-heading underline-accent">Send Us an Enquiry</h2>
-            <p className="mx-auto mt-6 max-w-2xl text-base text-muted-foreground leading-relaxed">
+            <p className="mx-auto mt-6 max-w-2xl text-sm md:text-base text-muted-foreground leading-relaxed">
               Fill in the details below and our team will get back to you shortly.
             </p>
           </div>
@@ -150,7 +150,7 @@ function ContactPage() {
 
             <button
               type="submit"
-              className="mt-8 inline-flex w-full md:w-auto items-center justify-center gap-2 rounded-sm bg-[color:var(--brand)] px-8 py-3 text-base font-semibold text-primary-foreground shadow-sm transition-all duration-300 hover:bg-[color:var(--brand-dark)] hover:shadow-lg hover:-translate-y-0.5"
+              className="mt-8 inline-flex w-full md:w-auto items-center justify-center gap-2 rounded-sm bg-[color:var(--brand)] px-6 md:px-8 py-2 md:py-3 text-sm md:text-base font-semibold text-primary-foreground shadow-sm transition-all duration-300 hover:bg-[color:var(--brand-dark)] hover:shadow-lg hover:-translate-y-0.5"
             >
               <Send className="h-4 w-4" /> Submit Enquiry
             </button>

@@ -89,7 +89,7 @@ function ProductGrid({ items }: { items: string[] }) {
       {items.map((name, i) => (
         <div
           key={name}
-          className="rounded-sm border border-border bg-card px-4 py-3 text-base text-[color:var(--brand-dark)] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 hover:border-[color:var(--brand)]/40 animate-fade-in-up"
+          className="rounded-sm border border-border bg-card px-4 py-3 text-sm md:text-base text-[color:var(--brand-dark)] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 hover:border-[color:var(--brand)]/40 animate-fade-in-up"
           style={{ animationDelay: `${Math.min(i * 30, 600)}ms` }}
         >
           <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-[color:var(--brand)] align-middle" />
@@ -110,7 +110,7 @@ function ProductsPage() {
         <div className="absolute inset-0 bg-[color:var(--brand-dark)]/70" />
         <div className="relative z-10 flex h-full flex-col items-center justify-center px-6 text-center text-primary-foreground">
           <h1 className="text-3xl md:text-4xl font-semibold underline-accent animate-fade-in-up">OUR PRODUCTS</h1>
-          <p className="mt-6 max-w-2xl text-base text-primary-foreground/85 leading-relaxed animate-fade-in-up delay-100">
+          <p className="mt-6 max-w-2xl text-sm md:text-base text-primary-foreground/85 leading-relaxed animate-fade-in-up delay-100">
             A comprehensive range of pharmaceutical and cosmetics raw materials sourced with strict quality standards.
           </p>
         </div>
@@ -121,12 +121,12 @@ function ProductsPage() {
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex items-center gap-3">
-            <span className="flex h-12 w-12 items-center justify-center rounded-full border border-[color:var(--brand)]/30 text-[color:var(--brand)]">
-              <FlaskConical className="h-6 w-6" />
+            <span className="flex h-10 w-10 md:h-12 md:w-12 shrink-0 items-center justify-center rounded-full border border-[color:var(--brand)]/30 text-[color:var(--brand)]">
+              <FlaskConical className="h-5 w-5 md:h-6 md:w-6" />
             </span>
             <div>
-              <h2 className="text-2xl font-semibold text-[color:var(--brand-dark)]">Pharmaceuticals Raw Material</h2>
-              <p className="text-base text-muted-foreground">High-purity APIs and excipients across IP, BP and USP grades.</p>
+              <h2 className="text-xl md:text-2xl font-semibold text-[color:var(--brand-dark)]">Pharmaceuticals Raw Material</h2>
+              <p className="text-sm md:text-base text-muted-foreground">High-purity APIs and excipients across IP, BP and USP grades.</p>
             </div>
           </div>
           <ProductGrid items={pharmaceuticals} />
@@ -137,12 +137,12 @@ function ProductsPage() {
       <section className="py-20 bg-[color:var(--brand-light)]/40">
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex items-center gap-3">
-            <span className="flex h-12 w-12 items-center justify-center rounded-full border border-[color:var(--brand)]/30 text-[color:var(--brand)]">
-              <Sparkles className="h-6 w-6" />
+            <span className="flex h-10 w-10 md:h-12 md:w-12 shrink-0 items-center justify-center rounded-full border border-[color:var(--brand)]/30 text-[color:var(--brand)]">
+              <Sparkles className="h-5 w-5 md:h-6 md:w-6" />
             </span>
             <div>
-              <h2 className="text-2xl font-semibold text-[color:var(--brand-dark)]">Cosmetics Raw Materials</h2>
-              <p className="text-base text-muted-foreground">Surfactants, emulsifiers, actives and specialty ingredients for personal care.</p>
+              <h2 className="text-xl md:text-2xl font-semibold text-[color:var(--brand-dark)]">Cosmetics Raw Materials</h2>
+              <p className="text-sm md:text-base text-muted-foreground">Surfactants, emulsifiers, actives and specialty ingredients for personal care.</p>
             </div>
           </div>
           <ProductGrid items={cosmetics} />
